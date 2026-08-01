@@ -1,0 +1,20 @@
+env/
+
+# Biến môi trường bí mật - Không bao giờ commit file .env thật
+.env
+
+#python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+
+# Vector store đã sinh ra - có thể tạo lại bằng: python scripts/ingest.py
+data/processed/*
+!data/processed/.gitkeep
+
+# IDE / OS
+.vscode/
